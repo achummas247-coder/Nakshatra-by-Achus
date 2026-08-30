@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#17102e"
+    >
+
+    <title>Nakshatra — Name & Astrology</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="space-background">
+
+        <div class="stars"></div>
+
+        <div class="moon"></div>
+
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="glow glow-three"></div>
+
+    </div>
+
+
+    <!-- MAIN APP -->
+
+    <main class="app">
+
+        <!-- HEADER -->
+
+        <header class="hero">
+
+            <div class="brand-symbol">
+                ✦
+            </div>
+
+            <div class="brand">
+                <span class="brand-main">
+                    ASTRONOMYICAL
+                </span>
+
+                <span class="brand-sub">
+                    NAME • BIRTH • NAKSHATRA • ASTROLOGY
+                </span>
+            </div>
+
+            <h1>
+                Discover the
+                <span>story written in the stars.</span>
+            </h1>
+
+            <p>
+                Enter your name and birth details to explore
+                your name meaning, Nakshatra, Rashi,
+                personality and monthly astrological reading.
+            </p>
+
+        </header>
+
+
+        <!-- LANGUAGE -->
+
+        <div class="language-switch">
+
+            <button
+                id="englishBtn"
+                class="language-btn active"
+            >
+                🇬🇧 English
+            </button>
+
+            <button
+                id="malayalamBtn"
+                class="language-btn"
+            >
+                🇮🇳 മലയാളം
+            </button>
+
+        </div>
+
+
+        <!-- FORM CARD -->
+
+        <section class="form-card">
+
+            <div class="card-heading">
+
+                <div class="heading-icon">
+                    ✨
+                </div>
+
+                <div>
+
+                    <h2>
+                        Your Astro Profile
+                    </h2>
+
+                    <p>
+                        Enter your birth details
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <form id="astroForm">
+
+                <!-- NAME -->
+
+                <div class="field full">
+
+                    <label for="name">
+                        Your Name
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            👤
+                        </span>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- DOB -->
+
+                <div class="field">
+
+                    <label for="dob">
+                        Date of Birth
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            📅
+                        </span>
+
+                        <input
+                            type="date"
+                            id="dob"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- TIME -->
+
+                <div class="field">
+
+                    <label for="birthTime">
+                        Birth Time
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            ⏰
+                        </span>
+
+                        <input
+                            type="time"
+                            id="birthTime"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- PLACE -->
+
+                <div class="field full">
+
+                    <label for="birthPlace">
+                        Birth Place
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">
+                            📍
+                        </span>
+
+                        <input
+                            type="text"
+                            id="birthPlace"
+                            placeholder="Example: Alappuzha, Kerala, India"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- NAKSHATRA -->
+
+                <div class="field">
+
+                    <label for="nakshatra">
+                        Nakshatra
+                        <small>(Optional)</small>
+                    </label>
+
+                    <div class="select-wrapper">
+
+                        <select id="nakshatra">
+
+                            <option value="">
+                                Let AI determine
+                            </option>
+
+                            <option>Ashwini</option>
+                            <option>Bharani</option>
+                            <option>Krittika</option>
+                            <option>Rohini</option>
+                            <option>Mrigashira</option>
+                            <option>Ardra</option>
+                            <option>Punarvasu</option>
+                            <option>Pushya</option>
+                            <option>Ashlesha</option>
+                            <option>Magha</option>
+                            <option>Purva Phalguni</option>
+                            <option>Uttara Phalguni</option>
+                            <option>Hasta</option>
+                            <option>Chitra</option>
+                            <option>Swati</option>
+                            <option>Vishakha</option>
+                            <option>Anuradha</option>
+                            <option>Jyeshtha</option>
+                            <option>Mula</option>
+                            <option>Purva Ashadha</option>
+                            <option>Uttara Ashadha</option>
+                            <option>Shravana</option>
+                            <option>Dhanishta</option>
+                            <option>Shatabhisha</option>
+                            <option>Purva Bhadrapada</option>
+                            <option>Uttara Bhadrapada</option>
+                            <option>Revati</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RASHI -->
+
+                <div class="field">
+
+                    <label for="rashi">
+                        Rashi
+                        <small>(Optional)</small>
+                    </label>
+
+                    <div class="select-wrapper">
+
+                        <select id="rashi">
+
+                            <option value="">
+                                Let AI determine
+                            </option>
+
+                            <option>Mesha (Aries)</option>
+                            <option>Vrishabha (Taurus)</option>
+                            <option>Mithuna (Gemini)</option>
+                            <option>Karka (Cancer)</option>
+                            <option>Simha (Leo)</option>
+                            <option>Kanya (Virgo)</option>
+                            <option>Tula (Libra)</option>
+                            <option>Vrishchika (Scorpio)</option>
+                            <option>Dhanu (Sagittarius)</option>
+                            <option>Makara (Capricorn)</option>
+                            <option>Kumbha (Aquarius)</option>
+                            <option>Meena (Pisces)</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GENDER -->
+
+                <div class="field">
+
+                    <label for="gender">
+                        Gender
+                        <small>(Optional)</small>
+                    </label>
+
+                    <div class="select-wrapper">
+
+                        <select id="gender">
+
+                            <option value="">
+                                Prefer not to say
+                            </option>
+
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button
+                    type="submit"
+                    id="analyzeBtn"
+                    class="analyze-button"
+                >
+
+                    <span class="button-icon">
+                        ✨
+                    </span>
+
+                    <span id="buttonText">
+                        Reveal My Astro Profile
+                    </span>
+
+                    <span class="button-arrow">
+                        →
+                    </span>
+
+                </button>
+
+            </form>
+
+
+            <p class="privacy-note">
+                ✦ Your details are used only to generate
+                your requested reading in this page.
+            </p>
+
+        </section>
+
+
+        <!-- ERROR -->
+
+        <div
+            id="errorBox"
+            class="error-box hidden"
+        ></div>
+
+
+        <!-- LOADING -->
+
+        <section
+            id="loading"
+            class="loading-card hidden"
+        >
+
+            <div class="orbit-loader">
+
+                <div class="orbit-circle"></div>
+
+                <div class="loader-star">
+                    ✦
+                </div>
+
+            </div>
+
+            <h3>
+                Reading the stars...
+            </h3>
+
+            <p id="loadingText">
+                Creating your personalized profile
+            </p>
+
+        </section>
+
+
+        <!-- RESULT -->
+
+        <section
+            id="result"
+            class="result-section hidden"
+        >
+
+            <!-- PROFILE HEADER -->
+
+            <div class="profile-card">
+
+                <div class="profile-symbol">
+                    ✦
+                </div>
+
+                <div class="profile-info">
+
+                    <span>
+                        YOUR ASTRO PROFILE
+                    </span>
+
+                    <h2 id="resultName">
+                        —
+                    </h2>
+
+                    <p id="resultBirth">
+                        —
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- ASTRO GRID -->
+
+            <div class="astro-grid">
+
+                <div class="astro-item">
+
+                    <span class="astro-icon">
+                        🌙
+                    </span>
+
+                    <small>
+                        Nakshatra
+                    </small>
+
+                    <strong id="resultNakshatra">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="astro-item">
+
+                    <span class="astro-icon">
+                        ♈
+                    </span>
+
+                    <small>
+                        Rashi
+                    </small>
+
+                    <strong id="resultRashi">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="astro-item">
+
+                    <span class="astro-icon">
+                        ☀️
+                    </span>
+
+                    <small>
+                        Sun Sign
+                    </small>
+
+                    <strong id="resultSunSign">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="astro-item">
+
+                    <span class="astro-icon">
+                        ✨
+                    </span>
+
+                    <small>
+                        Element
+                    </small>
+
+                    <strong id="resultElement">
+                        —
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAME MEANING -->
+
+            <div class="result-card">
+
+                <div class="result-title">
+
+                    <span>
+                        🔤
+                    </span>
+
+                    <div>
+
+                        <small>
+                            YOUR NAME
+                        </small>
+
+                        <h3>
+                            Name Meaning
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="meaning-columns">
+
+                    <div class="meaning-box">
+
+                        <h4>
+                            🇬🇧 English
+                        </h4>
+
+                        <p id="englishMeaning">
+                            —
+                        </p>
+
+                    </div>
+
+
+                    <div class="meaning-box malayalam-box">
+
+                        <h4>
+                            🇮🇳 മലയാളം
+                        </h4>
+
+                        <p id="malayalamMeaning">
+                            —
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PERSONALITY -->
+
+            <div class="result-card">
+
+                <div class="result-title">
+
+                    <span>
+                        🧠
+                    </span>
+
+                    <div>
+
+                        <small>
+                            PERSONALITY
+                        </small>
+
+                        <h3>
+                            Personality Reading
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <p
+                    id="personality"
+                    class="large-text"
+                >
+                    —
+                </p>
+
+            </div>
+
+
+            <!-- STRENGTHS / CHALLENGES -->
+
+            <div class="two-column">
+
+                <div class="result-card">
+
+                    <div class="result-title">
+
+                        <span>
+                            💎
+                        </span>
+
+                        <div>
+
+                            <small>
+                                POSITIVE SIDE
+                            </small>
+
+                            <h3>
+                                Strengths
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                    <ul id="strengths">
+                    </ul>
+
+                </div>
+
+
+                <div class="result-card">
+
+                    <div class="result-title">
+
+                        <span>
+                            🌗
+                        </span>
+
+                        <div>
+
+                            <small>
+                                GROWTH AREA
+                            </small>
+
+                            <h3>
+                                Challenges
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                    <ul id="challenges">
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- CAREER -->
+
+            <div class="result-card">
+
+                <div class="result-title">
+
+                    <span>
+                        💼
+                    </span>
+
+                    <div>
+
+                        <small>
+                            CAREER
+                        </small>
+
+                        <h3>
+                            Career & Education
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <p
+                    id="career"
+                    class="large-text"
+                >
+                    —
+                </p>
+
+            </div>
+
+
+            <!-- LOVE -->
+
+            <div class="result-card">
+
+                <div class="result-title">
+
+                    <span>
+                        ❤️
+                    </span>
+
+                    <div>
+
+                        <small>
+                            RELATIONSHIPS
+                        </small>
+
+                        <h3>
+                            Love & Relationships
+                        </h3>
+
+                    </div>
+
+                </div>
+
+                <p
+                    id="love"
+                    class="large-text"
+                >
+                    —
+                </p>
+
+            </div>
+
+
+            <!-- MONTHLY -->
+
+            <div class="monthly-card">
+
+                <div class="monthly-header">
+
+                    <div>
+
+                        <small>
+                            CURRENT MONTH
+                        </small>
+
+                        <h2 id="monthTitle">
+                            Monthly Reading
+                        </h2>
+
+                    </div>
+
+                    <span>
+                        🌙
+                    </span>
+
+                </div>
+
+
+                <p
+                    id="monthlyOverview"
+                    class="monthly-overview"
+                >
+                    —
+                </p>
+
+
+                <div class="monthly-grid">
+
+                    <div class="monthly-item">
+
+                        <span>
+                            💼
+                        </span>
+
+                        <strong>
+                            Career
+                        </strong>
+
+                        <p id="monthlyCareer">
+                            —
+                        </p>
+
+                    </div>
+
+
+                    <div class="monthly-item">
+
+                        <span>
+                            ❤️
+                        </span>
+
+                        <strong>
+                            Love
+                        </strong>
+
+                        <p id="monthlyLove">
+                            —
+                        </p>
+
+                    </div>
+
+
+                    <div class="monthly-item">
+
+                        <span>
+                            💰
+                        </span>
+
+                        <strong>
+                            Finance
+                        </strong>
+
+                        <p id="monthlyFinance">
+                            —
+                        </p>
+
+                    </div>
+
+
+                    <div class="monthly-item">
+
+                        <span>
+                            📚
+                        </span>
+
+                        <strong>
+                            Education
+                        </strong>
+
+                        <p id="monthlyEducation">
+                            —
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LUCKY -->
+
+            <div class="result-card">
+
+                <div class="result-title">
+
+                    <span>
+                        🍀
+                    </span>
+
+                    <div>
+
+                        <small>
+                            LUCKY DETAILS
+                        </small>
+
+                        <h3>
+                            Your Lucky Guide
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="lucky-grid">
+
+                    <div>
+                        <small>
+                            Lucky Number
+                        </small>
+
+                        <strong id="luckyNumber">
+                            —
+                        </strong>
+                    </div>
+
+
+                    <div>
+                        <small>
+                            Lucky Day
+                        </small>
+
+                        <strong id="luckyDay">
+                            —
+                        </strong>
+                    </div>
+
+
+                    <div>
+                        <small>
+                            Lucky Colour
+                        </small>
+
+                        <strong id="luckyColour">
+                            —
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- DISCLAIMER -->
+
+            <div class="disclaimer">
+
+                <span>
+                    ✦
+                </span>
+
+                <p>
+                    Astrology is a traditional interpretive
+                    practice. This reading is generated for
+                    reflection and entertainment and should not
+                    be treated as a guaranteed prediction of
+                    future events or as professional advice.
+                </p>
+
+            </div>
+
+
+            <!-- AGAIN -->
+
+            <button
+                id="newReadingBtn"
+                class="new-reading"
+            >
+                ✦ Create Another Reading
+            </button>
+
+        </section>
+
+
+        <footer>
+
+            <div>
+                ✦ ASTRONOMYICAL ✦
+            </div>
+
+            <p>
+                Name • Birth • Nakshatra • Astrology
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
